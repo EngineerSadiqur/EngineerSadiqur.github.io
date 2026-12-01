@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SADIQUR.DEV — Building Ideas. Creating Technology. Personal portfolio, projects, and learning journey.">
+  <meta name="theme-color" content="#080808">
+  <title>SADIQUR.DEV | Building Ideas. Creating Technology.</title>
+  <style>
+    :root{--bg:#080808;--panel:#111;--gold:#d8ad50;--gold2:#f6d98a;--muted:#aaa;--line:#493919}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% 0%,#211707 0%,#080808 48%);color:#f6f2e9;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#080808eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}
+    .brand{font-weight:900;letter-spacing:.04em;font-size:1.35rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;color:#ddd;font-size:.93rem}.navlinks a:hover{color:var(--gold)}
+    .hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:95px 0 75px;position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #8c6828;border-radius:50%;opacity:.13;filter:blur(1px)}
+    .hero:before{left:-270px;top:80px}.hero:after{right:-270px;bottom:0}
+    .mark{width:94px;height:94px;border:2px solid var(--gold);border-radius:28px;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold2);font-size:3.6rem;font-weight:900;transform:rotate(-8deg);box-shadow:0 0 38px #b8872633}
+    h1{font-size:clamp(2.8rem,8vw,6.2rem);line-height:1.04;letter-spacing:.045em;margin:0;background:linear-gradient(110deg,#fff0b4,#c18a26,#fff0b4);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .tag{color:var(--gold2);letter-spacing:.2em;font-size:clamp(.75rem,2vw,1.05rem);margin:20px 0 16px}
+    .intro{color:#c8c2b5;max-width:650px;margin:0 auto 30px}
+    .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:25px 0 34px}
+    .chip,.btn{border:1px solid var(--gold);border-radius:999px;padding:9px 17px;color:#f7e5b2;background:#120e07}
+    .btn{display:inline-block;padding:12px 24px;font-weight:700;transition:.2s}.btn:hover{background:var(--gold);color:#080808;transform:translateY(-2px)}
+    section{padding:74px 0;border-top:1px solid #2c2415}.eyebrow{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800}
+    h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:8px 0 22px}.lead{color:#c2bdb2;max-width:760px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#17140e,#0e0e0e);border:1px solid #44351b;border-radius:18px;padding:23px;box-shadow:0 12px 35px #0005}
+    .card h3{margin:0 0 8px;color:var(--gold2)}.card p{color:#bbb;margin:0}.status{display:inline-block;margin-top:16px;color:#d8bd7b;font-size:.78rem;border:1px solid #55421f;padding:4px 9px;border-radius:30px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{border:1px solid #4a391a;border-radius:9px;padding:9px 13px;color:#e6d4a7;background:#100d07}
+    .journal{border-left:2px solid var(--gold);padding:2px 0 2px 22px;color:#c4bfb4}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#aaa;text-align:center;font-size:.9rem}
+    .gold{color:var(--gold2)}
+    @media(max-width:760px){.navlinks{display:none}.grid{grid-template-columns:1fr}.hero{min-height:590px;padding:75px 0}.tag{letter-spacing:.12em}section{padding:56px 0}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">SADIQUR<span>.DEV</span></a>
+  <div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <section class="hero" id="home" style="border:0">
+    <div class="wrap">
+      <div class="mark">S</div>
+      <h1>SADIQUR.DEV</h1>
+      <div class="tag">BUILDING IDEAS. CREATING TECHNOLOGY.</div>
+      <p class="intro">A personal space for technology, software development, AI exploration, and the journey of turning ideas into useful digital products.</p>
+      <div class="chips"><span class="chip">⌘ Python</span><span class="chip">▣ Android</span><span class="chip">✧ AI</span><span class="chip">◈ Projects</span><span class="chip">✎ Learning</span></div>
+      <a class="btn" href="#projects">Explore My Projects</a>
+    </div>
+  </section>
+  <section id="about"><div class="wrap">
+    <div class="eyebrow">A little about me</div><h2>Learning. Building. Improving.</h2>
+    <p class="lead">Welcome to SADIQUR.DEV. I work in IT services and enjoy exploring practical technology—from hardware, networking, and multimedia systems to Python, Android development, and AI. This website documents my learning journey and the projects I work on.</p>
+  </div></section>
+  <section id="skills"><div class="wrap">
+    <div class="eyebrow">What I'm exploring</div><h2>Skills & Interests</h2>
+    <div class="skills"><span>Python</span><span>Android Development</span><span>Artificial Intelligence</span><span>Networking</span><span>CCTV Systems</span><span>Hardware Support</span><span>Multimedia Systems</span><span>Problem Solving</span></div>
+  </div></section>
+  <section id="projects"><div class="wrap">
+    <div class="eyebrow">Selected work</div><h2>Projects & Ideas</h2>
+    <div class="grid">
+      <article class="card"><h3>ClashBase BD</h3><p>An Android app concept for organizing and discovering Clash of Clans base layouts by Town Hall level and strategy.</p><span class="status">Planning / Learning</span></article>
+      <article class="card"><h3>Hisab AI</h3><p>A Bangla-first personal finance app concept focused on expense tracking, offline-first data, and helpful AI features.</p><span class="status">Planning / Learning</span></article>
+      <article class="card"><h3>Python Practice Lab</h3><p>A growing collection of Python exercises and small projects created while learning software development step by step.</p><span class="status">Learning in progress</span></article>
+    </div>
+  </div></section>
+  <section id="journey"><div class="wrap">
+    <div class="eyebrow">The process</div><h2>My Learning Journey</h2>
+    <div class="journal">I believe in learning by building. I’m strengthening my programming fundamentals, practising consistently, and gradually turning small experiments into useful projects. This section will grow with new milestones, lessons, and releases.</div>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <div class="eyebrow">Get in touch</div><h2>Let's Connect</h2>
+    <p class="lead">Have an idea, a project, or a useful resource to share? Connect with me on LinkedIn.</p>
+    <a class="btn" href="https://www.linkedin.com/in/sadiqm30/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+  </div></section>
+</main>
+<footer><div class="wrap">© 2026 <span class="gold">SADIQUR.DEV</span> · Building Ideas. Creating Technology.</div></footer>
+</body></html>
